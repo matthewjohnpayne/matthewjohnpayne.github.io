@@ -1,38 +1,38 @@
 {
-  "cutoff_time": "2026-11-03T12:00:00+00:00",
-  "designated_objects": 1617604,
+  "cutoff_time": "2026-12-04T05:00:00+00:00",
+  "designated_objects": 1635904,
   "designated_this_half_month": 0,
   "designated_this_month": 0,
-  "designated_this_year": 20733,
+  "designated_this_year": 27595,
   "identifications": 490506,
   "mpec_counts": {
-    "DOU": 10301,
+    "DOU": 10332,
     "PHA": 162,
     "TNO": 38,
-    "comet": 6587,
+    "comet": 6613,
     "critical": 125,
     "distant": 189,
     "editorial": 52,
-    "identification": 734,
+    "identification": 737,
     "retraction": 15,
-    "single_object": 54018,
-    "total": 73187,
+    "single_object": 54520,
+    "total": 73747,
     "unusual": 228
   },
-  "named_comets": 4400,
+  "named_comets": 4410,
   "named_interstellar": 3,
   "named_minor_planets": 26525,
   "named_natural_satellites": 163,
-  "neocp_objects": 98,
+  "neocp_objects": 65,
   "numbered_objects": 896611,
   "object_type_counts": {
     "Comet": {
       "numbered": 507,
-      "unnumbered": 4081
+      "unnumbered": 4095
     },
     "Comet Fragment": {
       "numbered": 142,
-      "unnumbered": 85
+      "unnumbered": 87
     },
     "Dual Status (Minor Planet and Comet)": {
       "numbered": 9,
@@ -44,7 +44,7 @@
     },
     "Minor Planet": {
       "numbered": 895901,
-      "unnumbered": 716630
+      "unnumbered": 734916
     },
     "Natural Satellite of Planet": {
       "numbered": 182,
@@ -55,23 +55,23 @@
       "unnumbered": 11
     }
   },
-  "obs_deleted": 1689450,
-  "obs_duplicated": 2414411,
-  "obs_itf": 9053440,
-  "obs_published": 551244635,
-  "obscodes": 2734,
+  "obs_deleted": 1820738,
+  "obs_duplicated": 2436631,
+  "obs_itf": 8980689,
+  "obs_published": 556693570,
+  "obscodes": 2743,
   "orbit_type_counts": {
     "Amor": {
       "numbered": 1572,
-      "unnumbered": 13409
+      "unnumbered": 13538
     },
     "Apollo": {
       "numbered": 2001,
-      "unnumbered": 22395
+      "unnumbered": 22662
     },
     "Aten": {
       "numbered": 293,
-      "unnumbered": 3223
+      "unnumbered": 3255
     },
     "Atira": {
       "numbered": 9,
@@ -79,35 +79,31 @@
     },
     "Centaur": {
       "numbered": 164,
-      "unnumbered": 369
-    },
-    "Hyperbolic": {
-      "numbered": 0,
-      "unnumbered": 1
+      "unnumbered": 386
     },
     "Jovian Trojan": {
       "numbered": 10629,
-      "unnumbered": 5712
+      "unnumbered": 6069
     },
     "Jupiter Coupled": {
       "numbered": 1674,
-      "unnumbered": 3562
+      "unnumbered": 3697
     },
     "Long Period Comet": {
       "numbered": 2,
-      "unnumbered": 1080
+      "unnumbered": 1088
     },
     "Main Belt": {
       "numbered": 862549,
-      "unnumbered": 600059
+      "unnumbered": 616844
     },
     "Mars Crosser": {
       "numbered": 9195,
-      "unnumbered": 21365
+      "unnumbered": 21599
     },
     "Middle Other": {
       "numbered": 6773,
-      "unnumbered": 5645
+      "unnumbered": 5935
     },
     "Natural Satellite": {
       "numbered": 2,
@@ -115,18 +111,18 @@
     },
     "Neptune Trojan": {
       "numbered": 13,
-      "unnumbered": 42
+      "unnumbered": 41
     },
     "Short Period Comet": {
       "numbered": 491,
-      "unnumbered": 376
+      "unnumbered": 379
     },
     "TNO": {
       "numbered": 1038,
-      "unnumbered": 7201
+      "unnumbered": 7327
     }
   },
-  "pccp_objects": 11,
-  "program_codes": 2341,
-  "updated_at": "2026-11-03T12:05:26.473567+00:00"
+  "pccp_objects": 8,
+  "program_codes": 2382,
+  "updated_at": "2026-12-04T05:06:07.160255+00:00"
 }

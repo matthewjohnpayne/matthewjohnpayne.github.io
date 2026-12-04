@@ -1,45 +1,45 @@
 {
- "fetched": "2026-11-03T12:51:28.066Z",
+ "fetched": "2026-12-04T06:00:23.319Z",
  "mpecs": [
   {
-   "id": "2026-V12",
-   "date": "2026-11-03",
-   "subject": "2026 VF",
-   "url": "https://www.minorplanetcenter.net/mpec/K26/K26V12.html"
+   "id": "2026-X58",
+   "date": "2026-12-04",
+   "subject": "2026 XZ",
+   "url": "https://www.minorplanetcenter.net/mpec/K26/K26X58.html"
   },
   {
-   "id": "2026-V11",
-   "date": "2026-11-03",
-   "subject": "2026 VE",
-   "url": "https://www.minorplanetcenter.net/mpec/K26/K26V11.html"
+   "id": "2026-X57",
+   "date": "2026-12-04",
+   "subject": "2026 XY",
+   "url": "https://www.minorplanetcenter.net/mpec/K26/K26X57.html"
   },
   {
-   "id": "2026-V10",
-   "date": "2026-11-03",
-   "subject": "2026 VD",
-   "url": "https://www.minorplanetcenter.net/mpec/K26/K26V10.html"
+   "id": "2026-X56",
+   "date": "2026-12-04",
+   "subject": "2026 XX",
+   "url": "https://www.minorplanetcenter.net/mpec/K26/K26X56.html"
   },
   {
-   "id": "2026-V09",
-   "date": "2026-11-03",
-   "subject": "2026 VC",
-   "url": "https://www.minorplanetcenter.net/mpec/K26/K26V09.html"
+   "id": "2026-X55",
+   "date": "2026-12-03",
+   "subject": "2026 XW",
+   "url": "https://www.minorplanetcenter.net/mpec/K26/K26X55.html"
   },
   {
-   "id": "2026-V08",
-   "date": "2026-11-03",
-   "subject": "2026 UC4",
-   "url": "https://www.minorplanetcenter.net/mpec/K26/K26V08.html"
+   "id": "2026-X54",
+   "date": "2026-12-03",
+   "subject": "2026 XV",
+   "url": "https://www.minorplanetcenter.net/mpec/K26/K26X54.html"
   },
   {
-   "id": "2026-V07",
-   "date": "2026-11-02",
-   "subject": "2026 VB",
-   "url": "https://www.minorplanetcenter.net/mpec/K26/K26V07.html"
+   "id": "2026-X53",
+   "date": "2026-12-03",
+   "subject": "2026 XT",
+   "url": "https://www.minorplanetcenter.net/mpec/K26/K26X53.html"
   }
  ],
  "neocp": {
-  "count": 94,
-  "updated": "2026-11-03T12:50:24.000Z"
+  "count": 58,
+  "updated": "2026-12-04T06:00:00.000Z"
  }
 }

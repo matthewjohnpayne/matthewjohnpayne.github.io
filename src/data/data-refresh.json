@@ -1,6 +1,6 @@
 {
   "description": "Written by .github/workflows/data-refresh.yml: when the build-time data were last refreshed, and which steps succeeded.",
-  "date": "2026-11-03",
+  "date": "2026-12-04",
   "steps": {
     "mpc-today": "success",
     "mpc-stats": "success",
